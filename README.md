@@ -46,7 +46,7 @@ Welcome to the repository for my personal portfolio website. This is where I sho
 
 ## Deployment
 
-This site is deployed on Vercel. Push your code to GitHub and connect the repository to Vercel to deploy.
+This site is deployed on [Vercel](https://vercel.com) at [amaansaify.in](https://www.amaansaify.in). The Vercel project is connected to this GitHub repository, so every push to `main` triggers an automatic production deployment, and other branches/PRs get their own preview deployments.
 
 ## License
 
